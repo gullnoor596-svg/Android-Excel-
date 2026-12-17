@@ -1,25 +1,25 @@
 {
   "app": {
-    "name": "SheetLite",
-    "packageName": "com.sheetlite"
+    "name": "My Android Excel",
+    "packageName": "com.androidexcel"
   },
   "update": {
     "enabled": true,
     "mandatory": true,
     "versionCode": 3,
     "versionName": "0.2.1",
-    "downloadUrl": "REPLACE_WITH_GITHUB_RELEASE_ASSET_URL_FOR_V0.2.1",
-    "sha256": "REPLACE_WITH_REAL_RELEASE_APK_SHA256",
+    "downloadUrl": "REPLACE_WITH_GITHUB_RELEASE_APK_URL",
+    "sha256": "REPLACE_WITH_REAL_APK_SHA256",
     "releaseDate": "2026-12-17",
     "releaseNotes": [
-      "SheetLite update v0.2.1",
-      "Excel formula and workbook improvements",
+      "Excel features and improvements",
+      "Formula calculation improvements",
       "Bug fixes and performance improvements"
     ]
   },
   "dialog": {
-    "title": "SheetLite Update Available!",
-    "message": "A new version of SheetLite is available. Please update to continue.",
+    "title": "New Update Available!",
+    "message": "A new version is available. Please update to continue.",
     "updateButton": "UPDATE NOW",
     "progressTitle": "Downloading update...",
     "retryButton": "RETRY",
