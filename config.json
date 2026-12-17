@@ -1,47 +1,47 @@
 {
-  "app": {
-    "name": "My Android Excel",
-    "packageName": "com.androidexcel"
-  },
-  "update": {
-    "enabled": true,
-    "mandatory": true,
-    "versionCode": 3,
-    "versionName": "0.2.1",
-    "downloadUrl": "https://github.com/gullnoor596-svg/Android-Excel-/releases/download/V1.0.11/app-debug.apk",
-    "sha256": "REPLACE_WITH_REAL_APK_SHA256",
-    "releaseDate": "2026-12-17",
-    "releaseNotes": [
-      "Excel features and improvements",
-      "Formula calculation improvements",
-      "Bug fixes and performance improvements"
-    ]
-  },
-  "dialog": {
-    "title": "New Update Available!",
-    "message": "A new version is available. Please update to continue.",
-    "updateButton": "UPDATE NOW",
-    "progressTitle": "Downloading update...",
-    "retryButton": "RETRY",
-    "showProgress": true,
-    "showPercentage": true,
-    "showDownloadSpeed": true,
-    "showFileSize": true,
-    "showReleaseNotes": true,
-    "allowSkip": false
-  },
-  "security": {
-    "verifySha256": true,
-    "verifyPackageName": true,
-    "verifySignature": true,
-    "requireHttps": true
-  },
-  "settings": {
-    "checkOnAppStart": true,
-    "autoDownload": false,
-    "launchInstallerWhenDownloadCompletes": true,
-    "blockAppUntilUpdate": true,
-    "retryOnFailure": true,
-    "checkIntervalHours": 24
-  }
+"app": {
+"name": "My Android Excel",
+"packageName": "com.androidexcel"
+},
+"update": {
+"enabled": true,
+"mandatory": true,
+"versionCode": 3,
+"versionName": "0.2.1",
+"downloadUrl": "https://github.com/gullnoor596-svg/Android-Excel-/releases/download/v0.2.1/app-release.apk",
+"sha256": "REPLACE_WITH_REAL_APK_SHA256",
+"releaseDate": "2026-12-17",
+"releaseNotes": [
+"Excel features and improvements",
+"Formula calculation improvements",
+"Bug fixes and performance improvements"
+]
+},
+"dialog": {
+"title": "New Update Available!",
+"message": "A new version is available. Please update to continue.",
+"updateButton": "UPDATE NOW",
+"progressTitle": "Downloading update...",
+"retryButton": "RETRY",
+"showProgress": true,
+"showPercentage": true,
+"showDownloadSpeed": true,
+"showFileSize": true,
+"showReleaseNotes": true,
+"allowSkip": false
+},
+"security": {
+"verifySha256": true,
+"verifyPackageName": true,
+"verifySignature": true,
+"requireHttps": true
+},
+"settings": {
+"checkOnAppStart": true,
+"autoDownload": false,
+"launchInstallerWhenDownloadCompletes": true,
+"blockAppUntilUpdate": true,
+"retryOnFailure": true,
+"checkIntervalHours": 24
+}
 }
