@@ -1,0 +1,47 @@
+{
+  "app": {
+    "name": "My Excel App",
+    "packageName": "com.example.excel"
+  },
+  "update": {
+    "enabled": true,
+    "mandatory": true,
+    "versionCode": 10,
+    "versionName": "1.0.10",
+    "downloadUrl": "https://github.com/USERNAME/REPOSITORY/releases/download/v1.0.10/app-release.apk",
+    "sha256": "REPLACE_WITH_REAL_APK_SHA256",
+    "releaseDate": "2026-12-17",
+    "releaseNotes": [
+      "New Excel features",
+      "Formula calculation improvements",
+      "Bug fixes and performance improvements"
+    ]
+  },
+  "dialog": {
+    "title": "New Update Available!",
+    "message": "A new version is available. Please update to continue.",
+    "updateButton": "UPDATE NOW",
+    "progressTitle": "Downloading update...",
+    "retryButton": "RETRY",
+    "showProgress": true,
+    "showPercentage": true,
+    "showDownloadSpeed": true,
+    "showFileSize": true,
+    "showReleaseNotes": true,
+    "allowSkip": false
+  },
+  "security": {
+    "verifySha256": true,
+    "verifyPackageName": true,
+    "verifySignature": true,
+    "requireHttps": true
+  },
+  "settings": {
+    "checkOnAppStart": true,
+    "autoDownload": false,
+    "launchInstallerWhenDownloadCompletes": true,
+    "blockAppUntilUpdate": true,
+    "retryOnFailure": true,
+    "checkIntervalHours": 24
+  }
+}
