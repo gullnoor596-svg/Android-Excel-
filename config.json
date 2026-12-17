@@ -9,13 +9,15 @@
     "mandatory": true,
     "versionCode": 4,
     "versionName": "0.2.2",
-    "downloadUrl": "PASTE_EXACT_GITHUB_RELEASE_ASSET_URL_HERE",
-    "sha256": "PASTE_REAL_64_CHARACTER_SHA256_HERE",
+    "downloadUrl": "https://github.com/gullnoor596-svg/Android-Excel-/releases/download/0.2.2/app-debug.apk",
+    "sha256": "2e8c20c7fd5943a5afbd353ad9b4ad06d67568107b006d66199157ca9e1bf8cf",
     "releaseDate": "2026-12-17",
     "releaseNotes": [
       "Excel features and improvements",
       "Formula calculation improvements",
-      "Bug fixes and performance improvements"
+      "Advanced conditional formatting",
+      "Performance optimizations",
+      "Bug fixes and improvements"
     ]
   },
   "dialog": {
