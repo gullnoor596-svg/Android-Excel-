@@ -1,7 +1,10 @@
+
 {
   "latest_version": "0.2.3",
-  "minimum_version": "0.2.3",
-  "download_url": "https://github.com/gullnoor596-svg/Android-Excel-/releases/download/0.2.2/app-debug.apk",
+  "minimum_version": "0.2.1",
+  "versionCode": 5,
+  "latest_version_code": 5,
+  "download_url": "https://github.com/gullnoor596-svg/Android-Excel-/releases/download/0.2.3/app-debug.apk",
   "update_title": "New Update Available",
   "update_message": "A new version is available. Update now to get the latest features and improvements.",
   "expiry_enabled": false,
